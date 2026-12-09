@@ -1,0 +1,85 @@
+```css
+/* HEADER */
+.site-header {
+  background: #FFFFFF;
+  box-shadow: 0 3px 15px rgba(7, 29, 58, .12);
+}
+
+/* MENU AKTIF */
+.nav a:hover,
+.nav a.active,
+nav a:hover,
+nav a.active {
+  background: #071D3A;
+  color: #FFFFFF;
+}
+
+/* HERO */
+.hero {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(7, 29, 58, .92),
+      rgba(18, 59, 104, .55)
+    ),
+    url("images/gedung.jpg") center/cover no-repeat;
+}
+
+/* TOMBOL */
+.btn {
+  background: #123B68;
+  color: #FFFFFF;
+}
+
+.btn:hover {
+  background: #438BCB;
+}
+
+/* JUDUL SECTION */
+.section-heading h2,
+.content-panel h2 {
+  color: #071D3A;
+}
+
+/* KARTU */
+.card {
+  border-bottom: 3px solid #2468A0;
+}
+
+/* JAM OPERASIONAL */
+.clock {
+  background: #071D3A;
+  color: #FFFFFF;
+}
+
+/* BANNER PROFIL DAN KOLEKSI */
+.page-banner {
+  background: #071D3A;
+  border-bottom: 4px solid #438BCB;
+}
+
+/* FORM EMAIL */
+.email-form {
+  border-top: 5px solid #2468A0;
+}
+
+/* FOOTER */
+footer {
+  background: #071D3A;
+  border-top: 4px solid #438BCB;
+}
+
+footer strong,
+footer span {
+  color: #9CCBFA;
+}
+
+/* TOMBOL KEMBALI KE ATAS */
+#backToTop {
+  background: #123B68;
+}
+
+#backToTop:hover {
+  background: #438BCB;
+}
+```
